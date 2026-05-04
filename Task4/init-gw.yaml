@@ -1,0 +1,21 @@
+#cloud-config
+package_update: true
+packages:
+  - nginx
+
+write_files:
+  - content: |
+      server {
+          listen 80;
+          location /ping {
+              add_header Content-Type text/plain;
+              return 200 'pong';
+          }
+          location / {
+              root /var/www/html;
+          }
+      }
+    path: /etc/nginx/sites-available/default
+
+runcmd:
+  - systemctl restart nginx

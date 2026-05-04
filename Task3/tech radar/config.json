@@ -1,0 +1,123 @@
+{
+    "basePath": "/",
+    "baseUrl": "",
+    "editUrl": "",
+    "logoFile": "logo.png",
+    "jsFile": "",
+    "toggles": {
+      "showChart": true,
+      "showTagFilter": true,
+      "showQuadrantList": true,
+      "showEmptyRings": false
+    },
+    "sections": ["radar", "tags", "list"],
+    "colors": {
+      "foreground": "#002D54",
+      "background": "#FFFFFF",
+      "highlight": "#FF6C00",
+      "content": "#FFFFFF",
+      "text": "#333333",
+      "link": "#FF6C00",
+      "border": "rgba(0, 45, 84, 0.1)",
+      "tag": "rgba(255, 108, 0, 0.1)"
+    },
+    "quadrants": [
+      {
+        "id": "languages-and-frameworks",
+        "title": "Языки и Фреймворки",
+        "description": "",
+        "color": "#004A8D" 
+      },
+      {
+        "id": "methods-and-patterns",
+        "title": "Практики и Паттерны",
+        "description": "",
+        "color": "#002D54"
+      },
+      {
+        "id": "platforms-and-operations",
+        "title": "Платформы",
+        "description": "",
+        "color": "#005EB8"
+      },
+      {
+        "id": "tools",
+        "title": "Инструменты",
+        "description": "",
+        "color": "#40713f"
+      }
+    ],
+    "rings": [
+      {
+        "id": "adopt",
+        "title": "Активно используем",
+        "description": "Стандартные решения в банке",
+        "color": "#002D54",
+        "radius": 0.4,
+        "strokeWidth": 5
+      },
+      {
+        "id": "trial",
+        "title": "Пилотируем",
+        "description": "Пробуем на реальных проектах",
+        "color": "#005EB8",
+        "radius": 0.6,
+        "strokeWidth": 3
+      },
+      {
+        "id": "assess",
+        "title": "Изучаем",
+        "description": "Исследуем применимость",
+        "color": "#FF6C00",
+        "radius": 0.8,
+        "strokeWidth": 2
+      },
+      {
+        "id": "hold",
+        "title": "Вывод из эксплуатации",
+        "description": "постепенный вывод из эксплуатации, запрет на использование в новых системах",
+        "color": "#B2B2B2",
+        "radius": 1,
+        "strokeWidth": 0.75
+      }
+    ],
+    "flags": {
+      "new": {
+        "color": "#FF6C00",
+        "title": "Новое",
+        "titleShort": "N",
+        "description": "Впервые на радаре"
+      },
+      "changed": {
+        "color": "#005EB8",
+        "title": "Изменено",
+        "titleShort": "C",
+        "description": "Изменился статус или описание"
+      },
+      "default": {
+        "description": "Без изменений"
+      }
+    },
+    "chart": {
+      "size": 800,
+      "blipSize": 12
+    },
+    "social": [],
+    "imprint": "",
+    "labels": {
+      "title": "Технологический радар",
+      "imprint": "",
+      "quadrant": "Технические области",
+      "quadrantOverview": "Подробнее",
+      "zoomIn": "Приблизить",
+      "filterByTag": "Фильтр по тегам",
+      "footer": "Я.Практикум. Спринт 11",
+      "notUpdated": "Без обновлений",
+      "notFound": "404",
+      "pageAbout": "О радаре",
+      "pageOverview": "Обзор технологий",
+      "pageSearch": "Поиск",
+      "searchPlaceholder": "Найти технологию...",
+      "metaDescription": "Технологический радар : стандарты и перспективные технологии"
+    }
+}
